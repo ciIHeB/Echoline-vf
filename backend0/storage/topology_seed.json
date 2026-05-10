@@ -1,0 +1,45 @@
+{
+  "links": [
+    {
+      "src": {"host": "R1", "interface": "Fa0/0"},
+      "dst": {"host": "IOU1", "interface": "e0/0"},
+      "link_type": "ethernet"
+    },
+    {
+      "src": {"host": "R1", "interface": "Fa1/0"},
+      "dst": {"host": "INTERNET", "interface": "uplink"},
+      "link_type": "wan"
+    },
+    {
+      "src": {"host": "IOU1", "interface": "e0/3"},
+      "dst": {"host": "IOU4", "interface": "e0/0"},
+      "link_type": "ethernet"
+    },
+    {
+      "src": {"host": "IOU1", "interface": "e1/0"},
+      "dst": {"host": "Zabbix", "interface": "ens37"},
+      "link_type": "management"
+    },
+    {
+      "src": {"host": "IOU1", "interface": "e0/1"},
+      "dst": {"host": "linux server", "interface": "e0"},
+      "link_type": "ethernet"
+    },
+   
+    {
+      "src": {"host": "IOU4", "interface": "e0/1"},
+      "dst": {"host": "IOU5", "interface": "e0/0"},
+      "link_type": "ethernet"
+    },
+    {
+      "src": {"host": "IOU4", "interface": "e0/2"},
+      "dst": {"host": "pc linux 2", "interface": "0"},
+      "link_type": "ethernet"
+    },
+    {
+      "src": {"host": "IOU5", "interface": "e0/1"},
+      "dst": {"host": "pc linux 3", "interface": "e0"},
+      "link_type": "ethernet"
+    }
+  ]
+}
